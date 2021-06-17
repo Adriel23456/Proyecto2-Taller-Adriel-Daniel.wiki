@@ -101,17 +101,23 @@ Esta es la información que siempre se va a estar mostrando durante cualquier pa
 -	Después de testear correctamente el funcionamiento de este código, se implementó en la propia lógica de ordenamiento de datos para las puntuaciones del juego y funciono a la perfección gracias a que la lógica utilizada en la anterior aplicación era muy similar esta. 
 
 ## Resultados
-![](https://imgur.com/PsOz8Ym)
+
+![](https://user-images.githubusercontent.com/83792193/122458141-b5e47d00-cf6c-11eb-8e2b-e628a1668ab9.png)
+
 Imagen 1.
-![](https://imgur.com/gAQSsDl)
+
+![](https://user-images.githubusercontent.com/83792193/122458011-8cc3ec80-cf6c-11eb-8625-5f6dc3da0ac5.png)
+
 Imagen 2.
-![](https://imgur.com/mcdAF9e)
+
+![](https://user-images.githubusercontent.com/83792193/122458167-be3cb800-cf6c-11eb-98a7-39c94a1418b6.png)
+
 Imagen 3.
-![](https://imgur.com/X5B2DO3)
+
+![](https://user-images.githubusercontent.com/83792193/122458161-bc72f480-cf6c-11eb-916b-9694b505ee82.png)
+
 Imagen 4.
 
 En la imagen 1 se puede observar la apariencia del menú principal, este cuenta con tres botones para la selección de niveles. El botón “PLAY” inicia el juego desde el primer nivel y avanza al segundo y tercer nivel si se completan respectivamente. El botón “2” inicia el juego desde el segundo nivel y avanza al tercer nivel si se completa. Por último, el botón “3” inicia el juego en el tercer nivel y si se completa transiciona al menú principal. El botón de “SCORES” muestra los primeros siete puntajes (ver imagen 2). El botón “ABOUT” muestra la información que se puede observar en la imagen 3.
 
 La interfaz de juego durante los niveles se puede observar en la imagen 4. En la esquina superior izquierda se muestra la cantidad de tiempo que se lleva jugando el nivel. En la esquina superior derecha se muestra el nombre del jugador y las vidas restantes de la nave. En la parte superior central se encuentra el puntaje. En el resto de la pantalla se puede observar los meteoritos que tienen variaciones por instancias respecto a la forma e imagen. Por último, se puede observar la nave del jugador en la parte inferior que puede moverse por medio de las flechas del teclado.
-
-
