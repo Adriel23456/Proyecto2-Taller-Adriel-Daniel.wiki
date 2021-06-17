@@ -31,11 +31,6 @@ Este menú va a mostrar información complementaria, como el país de producció
 Este es el menú que se va a utilizar durante todos los niveles del juego y este generalmente va a estar desplegando la misma información, la vida actual del jugador, el tiempo del nivel en el que estemos, la puntuación que estemos logrando y al jugador junto a los obstáculos. Botones:
 -	**Exit**: Este botón va a permitir al jugador, regresar al menú principal, pero primero mostrando la puntuación lograda del jugador.
 
-**Menú de continuación:**
-Este es el menú que se va a utilizar después de lograr terminar el nivel 1 o el nivel 2, para permitirle al jugador la opción de regresar al menú principal con la puntuación que obtuvo o continuar al siguiente nivel. Botones:
--	**Exit**: Este botón va a permitir al jugador, regresar al menú principal, pero primero mostrando la puntuación lograda del jugador.
--	**Continuar**: Este botón le permite al jugador seguir adelante con el siguiente nivel.
-
 **Menú de puntuaciones:**
 Este es el menú que se va a utilizar después de que el jugador decide ir a este menú desde el menú principal, o desde el botón de exit de cualquier nivel o desde el menú de continuación de algún nivel. Este menú va a mostrar las actuales mejores 7 puntuaciones del juego, además de la puntuación obtenida por el actual jugador. Botones:
 -	**Exit**: Este botón va a permitir al jugador, regresar al menú principal.
